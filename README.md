@@ -45,6 +45,20 @@ Spécialité Informatique et Télécommunications
 ## Unité de recherche
 IRIT : Institut de Recherche en Informatique de Toulouse
 
-
 ## Licence
 Ce document est mis à disposition selon les termes de la licence CC BY-SA 4.0
+
+## Comment citer cette thèse
+
+```latex
+@PHDTHESIS{
+    title  = {{Architecture de contrôle pour l'intégration de l'edge computing dans les réseaux mobiles 5G}},
+    author = {Royer, Louis},
+    school = {{Université de Toulouse}},
+    year   = 2026,
+    month  = jul,
+    doi    = {10.70675/e9cb375dz1e95z457dzbf8fz00d325854f14},
+    type   = {Thèse},
+    hal    = {tel-05903892}
+}
+```
